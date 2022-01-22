@@ -12,6 +12,7 @@ Stuff that will be done little by little whenever the current feature implemente
 
 - option for "fun" stress dies, each 1 trigger a new dialog to roll again. 
 - puissant <skill/arts> and affinities
+- permissions management (who can see/edit what)
 
 
 ### medium term
@@ -27,6 +28,8 @@ In no particular order (yet)
 - Auras
 - Integrate sorting (effects/spells) into the Foundry core framework (instead of using a custome made one)
 - Encumberance management
+- covenant sheet review
+- lab/sanctum sheet review
 
 ### long term
 
