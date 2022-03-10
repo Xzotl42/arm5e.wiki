@@ -8,28 +8,37 @@ Stuff that will be done little by little whenever the current feature implemente
 - remove all labels and stuff that won't change from the template.json (
 - localization when missing
 
-### Short term
-
-- option for "fun" stress dies, each 1 trigger a new dialog to roll again. 
-- puissant <skill/arts> and affinities
-- permissions management (who can see/edit what)
-
 
 ### medium term
 In no particular order (yet)
 
-- advanced virtues and flaws (using Foundry active effects)
-- magic items creation
-- Beast actor sheet
-- Simplified/restricted character sheet based on player permissions
-- seasonal activities
-- lab activities
-- Take affinities into account 
-- Auras
-- Integrate sorting (effects/spells) into the Foundry core framework (instead of using a custome made one)
-- Encumberance management
-- covenant sheet review
-- lab/sanctum sheet review
+## More active effects
+1 Spells effects on target(s) of spell/magic item
+2 Spells duration
+3 Auras (ongoing already)
+
+## Beast actor sheet
+Shapeshifting
+
+### Simplified/restricted NPC/character sheet  based on player permissions
+
+### seasonal/long term activities
+1 aging
+1.1 aging points
+1.1 aging rolls (including longevity ritual) 
+2 lab activities
+2.1 magic items creation
+2.2 spell invention
+2.3 vis extraction
+2.4 experimentation
+3 books
+3.1 reading
+3.2 writting
+4 practice, training, teaching
+
+### Twilight
+### Covenant
+### Laboratory
 
 ### long term
 
