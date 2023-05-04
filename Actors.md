@@ -47,7 +47,7 @@ Some fields like size, soak and encumbrance are read only because they are compu
 **Fatigue**: Use the + and - signs to increase your fatigue or the rest button to reset.  
 As you can see below, it is possible to increase or decrease your fatigue levels and the associated penalty using [[Active effects]]:
 
-![](systems/arm5e/assets/userguide/Fatigue.png)
+![](../assets/userguide/Fatigue.png)
 
 **Wounds:** You can manually add wounds to a character here.
 
