@@ -64,7 +64,7 @@ The penalties for wounds and fatigue are automatically taken into account for ro
 
 This section will list all the abilities possessed by the character. As mentioned in the introduction chapter, you can add preconfigured abilities by drag and dropping from the sidebar, a Compendium or even another character sheet.
 
-![](systems/arm5e/assets/userguide/AbilitiesActor.png)
+![](./assets/userguide/AbilitiesActor.png)
 
 -   Click on the Ability label to roll for it.
     
